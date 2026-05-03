@@ -1,0 +1,32 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -c \"import py_compile; py_compile.compile\\('D:/software开发/fanqiezhong/番茄钟/pomodoro.py', doraise=True\\)\")",
+      "Bash(cd /tmp)",
+      "Bash(python -c ' *)",
+      "Bash(python -c \"import pygame; print\\(pygame.ver\\)\")",
+      "Bash(pip install *)",
+      "Bash(python *)",
+      "WebSearch",
+      "WebFetch(domain:bigsoundbank.com)",
+      "WebFetch(domain:www.chosic.com)",
+      "WebFetch(domain:www.freesoundslibrary.com)",
+      "Bash(curl -L -o \"/tmp/brooklet.mp3\" \"https://bigsoundbank.com/UPLOAD/mp3/0864.mp3\")",
+      "WebFetch(domain:www.aigei.com)",
+      "WebFetch(domain:www.free-stock-music.com)",
+      "Bash(curl -L --insecure -o \"/tmp/school-bell.zip\" \"https://www.freesoundslibrary.com/school-bell-sound/\")",
+      "Bash(curl -s -L --connect-timeout 15 -o \"/tmp/mixkit-upbeat.mp3\" \"https://assets.mixkit.co/music/644/644.mp3\")",
+      "Bash(curl -s --connect-timeout 5 -o /dev/null -w '%{http_code} ' https://assets.mixkit.co/music/__TRACKED_VAR__/__TRACKED_VAR__.mp3)",
+      "Bash(curl -s --connect-timeout 5 -o /dev/null -w '%{http_code}' https://assets.mixkit.co/sfx/__TRACKED_VAR__/__TRACKED_VAR__.mp3)",
+      "Bash(curl -s --connect-timeout 5 -o /tmp/bell___TRACKED_VAR__.mp3 https://assets.mixkit.co/active_storage/sfx/__TRACKED_VAR__/__TRACKED_VAR__-preview.mp3)",
+      "Bash(curl -s --connect-timeout 10 -o /tmp/music___TRACKED_VAR__.mp3 https://assets.mixkit.co/music/__TRACKED_VAR__/__TRACKED_VAR__.mp3)",
+      "Bash(timeout 3 \"D:/software开发/fanqiezhong/番茄钟/dist/番茄钟.exe\")",
+      "Bash(echo \"Exit code: $?\")",
+      "Bash(zip -j \"dist/番茄钟_安装包.zip\" \"dist/番茄钟.exe\")",
+      "Bash(gh auth *)"
+    ]
+  },
+  "disabledMcpjsonServers": [
+    "blender"
+  ]
+}

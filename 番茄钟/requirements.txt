@@ -1,0 +1,9 @@
+# 番茄钟依赖
+# 运行程序：直接运行 dist/番茄钟.exe（无需安装 Python）
+# 如需从源码运行：
+pip install pygame>=2.5.0
+
+# 如需重新打包 exe：
+pip install pyinstaller
+cd 番茄钟
+pyinstaller --onefile --windowed --name "番茄钟" --add-data "audio;audio" --hidden-import pygame pomodoro.py
